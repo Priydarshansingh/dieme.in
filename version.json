@@ -1,11 +1,20 @@
 {
   "dieme": {
-    "versionCode": 29,
-    "versionName": "1.2.26",
+    "versionCode": 30,
+    "versionName": "1.2.27",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "Native Cloud AI Thumbnail Studio integration, automated multi-provider AI shuffling (FLUX, SDXL, Gemini Imagen), Google Drive backend storage for chat & generations, and standalone Dieme app without companion APK dependency.",
+    "releaseNotes": "\u2022 Post clips to your own Telegram channel. Connect it once in Settings, then tap Telegram on any clip\n\u2022 New look for Home, Streams, Clips and Settings\n\u2022 The app no longer carries the Telegram bot key",
     "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-latest.apk",
-    "releaseDate": "2026-11-27",
-    "publishedAt": "2026-11-27T08:00:00Z"
+    "releaseDate": "2026-12-09",
+    "publishedAt": "2026-12-08T18:45:24Z"
+  },
+  "dgImages": {
+    "versionCode": 30,
+    "versionName": "1.2.27",
+    "minSupportedVersionCode": 1,
+    "releaseNotes": "\u2022 Post clips to your own Telegram channel. Connect it once in Settings, then tap Telegram on any clip\n\u2022 New look for Home, Streams, Clips and Settings\n\u2022 The app no longer carries the Telegram bot key",
+    "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dg-images-latest.apk",
+    "releaseDate": "2026-12-09",
+    "publishedAt": "2026-12-08T18:45:24Z"
   }
 }

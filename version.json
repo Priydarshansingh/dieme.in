@@ -1,0 +1,11 @@
+{
+  "dieme": {
+    "versionCode": 29,
+    "versionName": "1.2.26",
+    "minSupportedVersionCode": 1,
+    "releaseNotes": "Native Cloud AI Thumbnail Studio integration, automated multi-provider AI shuffling (FLUX, SDXL, Gemini Imagen), Google Drive backend storage for chat & generations, and standalone Dieme app without companion APK dependency.",
+    "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-latest.apk",
+    "releaseDate": "2026-11-27",
+    "publishedAt": "2026-11-27T08:00:00Z"
+  }
+}

@@ -1,20 +1,20 @@
 {
   "dieme": {
-    "versionCode": 32,
-    "versionName": "1.2.29",
+    "versionCode": 33,
+    "versionName": "1.3.0",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "\u2022 Help and Telegram links now point to @Diemee_bot and t.me/Diemesupport\n\u2022 Anonymous screen-view analytics to help us improve the app",
+    "releaseNotes": "Usage analytics: Clarity taps and heatmaps, per-screen tracking and key-action events",
     "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-latest.apk",
     "releaseDate": "2026-12-09",
-    "publishedAt": "2026-12-09T11:59:29Z"
+    "publishedAt": "2026-12-09T12:20:17Z"
   },
   "dgImages": {
-    "versionCode": 32,
-    "versionName": "1.2.29",
+    "versionCode": 33,
+    "versionName": "1.3.0",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "\u2022 Help and Telegram links now point to @Diemee_bot and t.me/Diemesupport\n\u2022 Anonymous screen-view analytics to help us improve the app",
+    "releaseNotes": "Usage analytics: Clarity taps and heatmaps, per-screen tracking and key-action events",
     "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dg-images-latest.apk",
     "releaseDate": "2026-12-09",
-    "publishedAt": "2026-12-09T11:59:29Z"
+    "publishedAt": "2026-12-09T12:20:17Z"
   }
 }

@@ -1,20 +1,20 @@
 {
   "dieme": {
-    "versionCode": 30,
-    "versionName": "1.2.27",
+    "versionCode": 31,
+    "versionName": "1.2.28",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "\u2022 Post clips to your own Telegram channel. Connect it once in Settings, then tap Telegram on any clip\n\u2022 New look for Home, Streams, Clips and Settings\n\u2022 The app no longer carries the Telegram bot key",
+    "releaseNotes": "\u2022 Connect YouTube now opens Google sign-in straight from the app\n\u2022 You can disconnect your YouTube channel in Settings\n\u2022 Thumbnail Studio sign-in fix",
     "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-latest.apk",
     "releaseDate": "2026-12-09",
-    "publishedAt": "2026-12-08T18:45:24Z"
+    "publishedAt": "2026-12-09T06:58:53Z"
   },
   "dgImages": {
-    "versionCode": 30,
-    "versionName": "1.2.27",
+    "versionCode": 31,
+    "versionName": "1.2.28",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "\u2022 Post clips to your own Telegram channel. Connect it once in Settings, then tap Telegram on any clip\n\u2022 New look for Home, Streams, Clips and Settings\n\u2022 The app no longer carries the Telegram bot key",
+    "releaseNotes": "\u2022 Connect YouTube now opens Google sign-in straight from the app\n\u2022 You can disconnect your YouTube channel in Settings\n\u2022 Thumbnail Studio sign-in fix",
     "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dg-images-latest.apk",
     "releaseDate": "2026-12-09",
-    "publishedAt": "2026-12-08T18:45:24Z"
+    "publishedAt": "2026-12-09T06:58:53Z"
   }
 }

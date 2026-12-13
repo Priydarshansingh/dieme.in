@@ -1,0 +1,63 @@
+# Published to github.com/Priydarshansingh/dieme.in as .github/workflows/release.yml by
+# scripts/release.py. Every release tag gets a GitHub Release with the APKs attached, so the
+# repo's Releases page always shows the current version.
+# To publish an older tag by hand: Actions > Publish release > Run workflow, enter the tag.
+name: Publish release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag to publish, for example v1.3.2'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the tagged files
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - name: Write release notes from version.json
+        run: |
+          python3 - <<'PY' > release-notes.md
+          import json
+          v = json.load(open('version.json'))
+          names = {'dieme': 'Dieme', 'dgImages': 'DG Images'}
+          files = {'dieme': 'dieme-app-latest.apk', 'dgImages': 'dg-images-latest.apk'}
+          for key, label in names.items():
+              app = v.get(key)
+              if not app:
+                  continue
+              print(f"## {label} {app['versionName']} (build {app['versionCode']})\n")
+              print(app.get('releaseNotes', '').strip() + "\n")
+              print(f"Download: `{files[key]}`")
+              if app.get('sha256'):
+                  print(f"SHA-256: `{app['sha256']}`")
+              print()
+          print("Both apps together: `dieme-suite-complete.zip`")
+          PY
+          cat release-notes.md
+
+      - name: Create or update the GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag || github.ref_name }}
+          name: Dieme ${{ inputs.tag || github.ref_name }}
+          body_path: release-notes.md
+          make_latest: true
+          fail_on_unmatched_files: false
+          files: |
+            download/dieme-app-latest.apk
+            download/dg-images-latest.apk
+            download/dieme-suite-complete.zip
+            version.json
+            extensions/*.dcast

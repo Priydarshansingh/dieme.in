@@ -1,26 +1,26 @@
 {
   "dieme": {
-    "versionCode": 35,
-    "versionName": "1.3.2",
+    "versionCode": 36,
+    "versionName": "1.3.3",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "Updates now download and install inside the app, with progress, and are checked before installing so a wrong or old file is never installed.\n\nUpdating from 1.3.0 or older? Uninstall the old app first, then install this one.",
-    "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-v1.3.2.apk",
+    "releaseNotes": "Faster, more secure release build. Plain web traffic is blocked, so the app only talks to its servers over HTTPS. Rewarded ads now unlock through the server for every user.\n\nUpdating from 1.3.0 or older? Uninstall the old app first, then install this one.",
+    "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-v1.3.3.apk",
     "latestUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dieme-app-latest.apk",
-    "releaseDate": "2026-12-13",
-    "publishedAt": "2026-12-13T17:55:13Z",
-    "sha256": "a0ffc896f24dd785556f0fb075acba9c718c012ba3bd723e7531a62744ee7890",
-    "sizeBytes": 41133980
+    "releaseDate": "2026-12-14",
+    "publishedAt": "2026-12-14T05:42:02Z",
+    "sha256": "d237f21278c398a542a64ee1d1401a4e07db0fd33e2bac33c02e03dedacac7f0",
+    "sizeBytes": 31662898
   },
   "dgImages": {
-    "versionCode": 35,
-    "versionName": "1.3.2",
+    "versionCode": 36,
+    "versionName": "1.3.3",
     "minSupportedVersionCode": 1,
-    "releaseNotes": "Updates now download and install inside the app, with progress, and are checked before installing so a wrong or old file is never installed.\n\nUpdating from 1.3.0 or older? Uninstall the old app first, then install this one.",
-    "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dg-images-v1.3.2.apk",
+    "releaseNotes": "Fixes the ChatGPT \"Authentication Error\" (invalid_state) when you leave the app during sign-in: the login now survives, and restarts on its own if it ever breaks. Release build: more secure, with backups of your ChatGPT login turned off.\n\nUpdating from 1.3.0 or older? Uninstall the old app first, then install this one.",
+    "downloadUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dg-images-v1.3.3.apk",
     "latestUrl": "https://raw.githubusercontent.com/Priydarshansingh/dieme.in/main/download/dg-images-latest.apk",
-    "releaseDate": "2026-12-13",
-    "publishedAt": "2026-12-13T17:55:13Z",
-    "sha256": "50f43adc2ebfc4770cf56e4526712346a9789736e10ba8551e0c180179ffe40a",
-    "sizeBytes": 17697904
+    "releaseDate": "2026-12-14",
+    "publishedAt": "2026-12-14T05:42:02Z",
+    "sha256": "33001c0775a67ba94340ef83aea82e491e52ac16a3517440e47728b6a2e94487",
+    "sizeBytes": 11692058
   }
 }
